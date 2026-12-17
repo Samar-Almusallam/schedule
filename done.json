@@ -40,6 +40,7 @@
   "staad|Check reactions against hand take-down",
   "staad|Re-run with optimum WGP concrete",
   "xl|Beam design sheet (flexure, shear)",
-  "xl|Quantities and cost sheet (from designs)"
+  "xl|Quantities and cost sheet (from designs)",
+  "man|Slab manual design (critical panel)"
  ]
 }
