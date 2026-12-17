@@ -75,6 +75,7 @@
   "cost|STAAD RCDC design (ACI 318-19)",
   "cost|Final design: two-way slabs (8.1–8.2)",
   "cost|Final design: one-way slabs (8.1–8.2)",
-  "cost|Final design: beams (8.3)"
+  "cost|Final design: beams (8.3)",
+  "cost|Final design: columns (8.4)"
  ]
 }
