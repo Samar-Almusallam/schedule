@@ -47,6 +47,7 @@
   "man|Footing manual design (bearing, punching, flexure)",
   "man|Compare manual results with Excel sheets",
   "str|Kuwait design criteria (codes, soil, wind)",
-  "str|Slab design"
+  "str|Slab design",
+  "str|Beam design"
  ]
 }
