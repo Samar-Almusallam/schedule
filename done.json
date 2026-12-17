@@ -50,6 +50,7 @@
   "str|Slab design",
   "str|Beam design",
   "str|Column design",
-  "str|Footing design"
+  "str|Footing design",
+  "str|Write Report 2 chapters"
  ]
 }
