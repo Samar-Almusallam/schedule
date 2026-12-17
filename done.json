@@ -31,6 +31,7 @@
   "xl|Load take-down sheet",
   "xl|Slab design sheet (ACI 318M-25)",
   "xl|Column design sheet",
-  "xl|Footing design sheet"
+  "xl|Footing design sheet",
+  "lab|Analyze 28-day compression, split tensile, MOR"
  ]
 }
