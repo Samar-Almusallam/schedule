@@ -61,6 +61,7 @@
   "cad|Beam reinforcement details in AutoCAD",
   "cad|Column reinforcement details in AutoCAD",
   "cad|Footing reinforcement details in AutoCAD",
-  "cad|Final slab drawings and schedule"
+  "cad|Final slab drawings and schedule",
+  "cad|Final beam drawings and schedule"
  ]
 }
