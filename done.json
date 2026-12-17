@@ -54,6 +54,7 @@
   "str|Write Report 2 chapters",
   "str|Merge and format",
   "str|Group review",
-  "str|Submit Progress Report 2"
+  "str|Submit Progress Report 2",
+  "cad|Convert structural drawings to DWG, clean grid"
  ]
 }
