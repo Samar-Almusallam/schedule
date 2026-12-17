@@ -44,6 +44,7 @@
   "man|Slab manual design (critical panel)",
   "man|Beam manual design (flexure, shear, deflection)",
   "man|Column manual design (axial, biaxial)",
-  "man|Footing manual design (bearing, punching, flexure)"
+  "man|Footing manual design (bearing, punching, flexure)",
+  "man|Compare manual results with Excel sheets"
  ]
 }
