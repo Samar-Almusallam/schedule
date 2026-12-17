@@ -70,6 +70,7 @@
   "cost|Cost: normal vs WGP concrete",
   "cost|Write final report",
   "co2|Collect emission factors (cement, steel, aggregates, glass)",
-  "co2|Embodied carbon per m³ for each mix"
+  "co2|Embodied carbon per m³ for each mix",
+  "co2|Villa embodied carbon from BOQ"
  ]
 }
