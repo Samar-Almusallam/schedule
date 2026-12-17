@@ -68,6 +68,7 @@
   "cost|Bill of quantities (concrete, steel)",
   "cost|Add 56-day results to report",
   "cost|Cost: normal vs WGP concrete",
-  "cost|Merge and format"
+  "cost|Merge and format",
+  "cost|Write final report"
  ]
 }
