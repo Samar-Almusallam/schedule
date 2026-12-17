@@ -38,6 +38,7 @@
   "lab|Analyze 56-day results and strength gain",
   "staad|Assign loads and ACI load combinations",
   "staad|Check reactions against hand take-down",
-  "staad|Re-run with optimum WGP concrete"
+  "staad|Re-run with optimum WGP concrete",
+  "xl|Beam design sheet (flexure, shear)"
  ]
 }
