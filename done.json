@@ -43,6 +43,7 @@
   "xl|Quantities and cost sheet (from designs)",
   "man|Slab manual design (critical panel)",
   "man|Beam manual design (flexure, shear, deflection)",
-  "man|Column manual design (axial, biaxial)"
+  "man|Column manual design (axial, biaxial)",
+  "man|Footing manual design (bearing, punching, flexure)"
  ]
 }
