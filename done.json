@@ -39,6 +39,7 @@
   "staad|Assign loads and ACI load combinations",
   "staad|Check reactions against hand take-down",
   "staad|Re-run with optimum WGP concrete",
-  "xl|Beam design sheet (flexure, shear)"
+  "xl|Beam design sheet (flexure, shear)",
+  "xl|Quantities and cost sheet (from designs)"
  ]
 }
