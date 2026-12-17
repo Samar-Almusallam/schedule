@@ -36,6 +36,7 @@
   "lab|Select optimum WGP mix",
   "lab|56-day compressive strength",
   "lab|Analyze 56-day results and strength gain",
-  "staad|Assign loads and ACI load combinations"
+  "staad|Assign loads and ACI load combinations",
+  "staad|Check reactions against hand take-down"
  ]
 }
