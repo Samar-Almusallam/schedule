@@ -48,6 +48,7 @@
   "man|Compare manual results with Excel sheets",
   "str|Kuwait design criteria (codes, soil, wind)",
   "str|Slab design",
-  "str|Beam design"
+  "str|Beam design",
+  "str|Column design"
  ]
 }
