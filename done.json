@@ -49,6 +49,7 @@
   "str|Kuwait design criteria (codes, soil, wind)",
   "str|Slab design",
   "str|Beam design",
-  "str|Column design"
+  "str|Column design",
+  "str|Footing design"
  ]
 }
