@@ -73,6 +73,7 @@
   "co2|Embodied carbon per m³ for each mix",
   "co2|Villa embodied carbon from BOQ",
   "cost|STAAD RCDC design (ACI 318-19)",
-  "cost|Final design: two-way slabs (8.1–8.2)"
+  "cost|Final design: two-way slabs (8.1–8.2)",
+  "cost|Final design: one-way slabs (8.1–8.2)"
  ]
 }
