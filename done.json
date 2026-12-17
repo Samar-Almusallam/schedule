@@ -64,6 +64,7 @@
   "cad|Final slab drawings and schedule",
   "cad|Final beam drawings and schedule",
   "cad|Final column drawings and schedule",
-  "cad|Final footing drawings and schedule"
+  "cad|Final footing drawings and schedule",
+  "cost|Bill of quantities (concrete, steel)"
  ]
 }
