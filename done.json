@@ -68,6 +68,7 @@
   "cost|Bill of quantities (concrete, steel)",
   "cost|Add 56-day results to report",
   "cost|Cost: normal vs WGP concrete",
-  "cost|Write final report"
+  "cost|Write final report",
+  "co2|Collect emission factors (cement, steel, aggregates, glass)"
  ]
 }
